@@ -1,0 +1,299 @@
+========== PÁGINA 1 | MÉTODO: native_text ==========
+Oficina Modelo Móveis
+Móveis em madeira maciça e estofados sob encomenda
+TABELA DE PREÇOS Nº 27
+Vigência a partir de 04/01/2027
+Substitui a tabela nº 26
+Condições gerais
+1.
+Preços em reais (R$), por unidade, sem IPI. O IPI de 5% é destacado na nota fiscal.
+2.
+Preços para entrega na cidade do Rio de Janeiro. Para outras cidades, o frete é cotado à parte.
+3.
+Prazo de produção: 45 dias úteis após a confirmação do pedido e o pagamento do sinal.
+4.
+Pagamento: 30% de sinal e o restante na entrega. Desconto de 3% para pagamento à vista.
+5.
+Tecido do cliente (COM): usar o preço da Grade 1 e somar 8%. O cliente envia 10% a mais de tecido.
+6.
+Medidas em centímetros (largura × profundidade × altura), com variação de até 2 cm.
+7.
+Preços sujeitos a alteração sem aviso. Vale a tabela vigente na data do pedido.
+Grades de tecido
+Grade 1
+Linho misto e algodão
+Grade 2
+Bouclé e chenille
+Grade 3
+Veludo
+Grade 4
+Linho puro
+Couro
+Couro natural semianilina
+Nesta tabela
+Estofados . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+páginas 2 e 3
+Mesas, cadeiras e aparadores . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+página 4
+Correções desta edição . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+página 4
+Lançamentos 2027 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+página 5
+Atendimento ao lojista
+comercial@oficinamodelo.example · (00) 0000-0000
+Rua Exemplo, 100 · Distrito Industrial · Cidade Exemplo
+CNPJ 00.000.000/0001-00
+Oficina Modelo Móveis · Tabela de preços nº 27 · vigência a partir de 04/01/2027
+Página 1 de 5
+Documento fictício, criado para o case prático da Novo Ambiente. Nomes, códigos, endereços e preços não correspondem a nenhum fornecedor real.
+
+========== PÁGINA 2 | MÉTODO: native_text ==========
+Oficina Modelo Móveis
+Tabela de preços nº 27 · vigência a partir de 04/01/2027
+Estofados
+Preços em R$ por unidade, sem IPI. Medidas em cm (L × P × A). Grades de tecido na página 1.
+Código
+Produto
+Configuração
+Medidas (cm)
+Grade 1
+Grade 2
+Grade 3
+Grade 4
+Couro
+JAT-01
+Sofá Jatobá
+Molas ensacadas; pés em madeira
+2 lugares
+180 × 95 × 80
+9.870,00
+10.540,00
+11.620,00
+12.380,00
+15.900,00
+JAT-02
+3 lugares
+220 × 95 × 80
+12.950,00
+1.389,00
+15.210,00
+16.240,00
+20.850,00
+JAT-03
+3 lugares com chaise
+280 × 160 × 80
+17.480,00
+18.750,00
+20.530,00
+21.920,00
+28.140,00
+CAM-01
+Poltrona Cambará
+Encosto alto; base giratória
+Única
+78 × 82 × 95
+4.290,00
+4.580,00
+5.040,00
+—
+7.490,00
+ING-01
+Poltrona Ingá
+Estrutura em madeira aparente
+Com braços
+75 × 80 × 78
+3.690,00
+3.940,00
+4.340,00
+4.630,00
+5.950,00
+ING-02
+Sem braços
+62 × 80 × 78
+3.150,00
+3.360,00
+3.700,00
+3.950,00
+5.080,00
+ARO-01
+Chaise Aroeira
+Única
+165 × 70 × 85
+6.120,00
+6.540,00
+7.200,00
+7.690,00
+9.880,00
+IPE-01
+Sofá Ipê
+Modular; módulos vendidos à parte
+Módulo de canto
+100 × 100 × 75
+5.980,00
+6.390,00
+7.040,00
+7.510,00
+sob consulta
+IPE-02
+Módulo central
+90 × 100 × 75
+4.870,00
+5.200,00
+5.730,00
+6.110,00
+7.860,00
+continua na próxima página
+Oficina Modelo Móveis · Tabela de preços nº 27 · vigência a partir de 04/01/2027
+Página 2 de 5
+Documento fictício, criado para o case prático da Novo Ambiente. Nomes, códigos, endereços e preços não correspondem a nenhum fornecedor real.
+
+========== PÁGINA 3 | MÉTODO: native_text ==========
+Oficina Modelo Móveis
+Tabela de preços nº 27 · vigência a partir de 04/01/2027
+Estofados (continuação)
+Preços em R$ por unidade, sem IPI. Medidas em cm (L × P × A). Grades de tecido na página 1.
+Código
+Produto
+Configuração
+Medidas (cm)
+Grade 1
+Grade 2
+Grade 3
+Grade 4
+Couro
+IPE-03
+Módulo chaise
+90 × 160 × 75
+6.640,00
+7.090,00
+7.810,00
+8.340,00
+10.720,00
+IPE-04
+Pufe do módulo
+90 × 90 × 42
+2.380,00
+2.540,00
+2.800,00
+2.990,00
+3.840,00
+PER-01
+Sofá Peroba
+Braços largos; almofadas soltas
+2 lugares
+170 × 90 × 82
+8.640,00
+9.230,00
+10.170,00
+10.860,00
+13.960,00
+PER-02
+3 lugares
+210 × 90 × 82
+10.980,00
+11.730,00
+12.920,00
+13.800,00
+17.730,00
+SEI-01
+Pufe Seixo
+Redondo Ø 50
+50 × 50 × 42
+1.240,00
+1.320,00
+1.460,00
+1.560,00
+2.010,00
+SEI-02
+Redondo Ø 70
+70 × 70 × 42
+1.690,00
+1.800,00
+1.990,00
+2.120,00
+2.730,00
+Almofadas decorativas não inclusas. Pedidos com tecido do cliente (COM): ver as condições na página 1.
+Oficina Modelo Móveis · Tabela de preços nº 27 · vigência a partir de 04/01/2027
+Página 3 de 5
+Documento fictício, criado para o case prático da Novo Ambiente. Nomes, códigos, endereços e preços não correspondem a nenhum fornecedor real.
+
+========== PÁGINA 4 | MÉTODO: native_text ==========
+Oficina Modelo Móveis
+Tabela de preços nº 27 · vigência a partir de 04/01/2027
+Mesas, cadeiras e aparadores
+Preços em R$ por unidade, sem IPI. Medidas em cm.
+Mesa de jantar Basalto
+Tampo em madeira maciça; base em aço com pintura epóxi
+preta.
+BAS-180 · 180 × 90 × 76 cm
+Freijó . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+R$ 6.850,00
+Nogueira . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . R$ 7.320,00
+Laca off-white . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+R$ 6.240,00
+BAS-220 · 220 × 100 × 76 cm
+Freijó . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+R$ 8.190,00
+Nogueira . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . R$ 8.760,00
+Laca off-white . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+R$ 7.450,00
+Cadeira Sálvia
+Estrutura em madeira maciça; assento estofado.
+SAL-01 · 48 × 55 × 82 cm
+Freijó, tecido Grade 1 . . . . . . . . . . . . . . . . . . . .
+R$ 1.890,00
+Freijó, tecido Grade 2 . . . . . . . . . . . . . . . . . . . .
+R$ 2.040,00
+Freijó, couro . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+R$ 2.380,00
+Nogueira, tecido Grade 1 . . . . . . . . . . . . . . . . . R$ 1.990,00
+Nogueira, tecido Grade 2 . . . . . . . . . . . . . . . . . R$ 2.140,00
+Nogueira, couro . . . . . . . . . . . . . . . . . . . . . . . . . .
+R$ 2.480,00
+Mesa lateral Quartzo
+Tampo em pedra natural; base em aço.
+QUA-45 · Ø 45 × 55 cm
+Mármore branco . . . . . . . . . . . . . . . . . . . . . . . . .
+R$ 2.480,00
+Mármore Marquina . . . . . . . . . . . . . . . . . . . . . . .
+R$ 2.690,00
+Travertino . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+R$ 2.350
+Banqueta Alecrim
+Assento em madeira maciça; apoio para os pés em aço.
+ALE-65 · Assento a 65 cm (balcão)
+Freijó* . . . . . . . . . . . . . . . . . . . . . . . R$ 1.650,00
+R$ 1.390,00
+Preto fosco . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . R$ 1.480,00
+ALE-75 · Assento a 75 cm (bar)
+Freijó . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+R$ 1.720,00
+Preto fosco . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . R$ 1.560,00
+* Promoção válida para pedidos até 31/01/2027.
+Aparador Ardósia
+Duas portas de correr; puxador cavado.
+ARD-160 · 160 × 45 × 80 cm
+Freijó . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+R$ 5.980,00
+Nogueira . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . R$ 6.420,00
+Laca colorida . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+sob consulta
+Correções desta edição (valem sobre os valores impressos)
+• Poltrona Cambará (CAM-01), couro: R$ 7.940,00. O valor impresso na página 2 está errado.
+• Mesa lateral Quartzo em Travertino (QUA-45) sai de linha em 31/03/2027. Pedidos aceitos até essa data.
+• Banqueta Alecrim 65 cm em Freijó (ALE-65): depois de 31/01/2027, volta a valer R$ 1.650,00.
+Oficina Modelo Móveis · Tabela de preços nº 27 · vigência a partir de 04/01/2027
+Página 4 de 5
+Documento fictício, criado para o case prático da Novo Ambiente. Nomes, códigos, endereços e preços não correspondem a nenhum fornecedor real.
+
+========== PÁGINA 5 | MÉTODO: ocr ==========
+Oficina Modelo Méveis Tabela de precos n° 27 - vigéncia a partir de’ 04/01/2027 . '
+' Itens incluídos depois do fechamento da tabela. Preços em R$ por unidade, sem IPI -
+| Código Produto Medidas (cm) Grade 1 Grade 2 Grade 3 Grade 4 Couro
+JUC-01 Poltrona Juçara 80 x 85 x 90 5.290,00 5.640,00 6.180,00 — 7.350,00
+N Codigo Produto Medidas (cm) Acabamento Preco
+CAL-01 Mesa de centro Calcario 100 x 60 x 35 Freijó 3.780,00 '
+: : Travertino 4.250,00 / . |
+/
+Oficina Modelo Méveis - Tabela de precos n° 27 - vigéncia a partir de 04/01 2027 Pagina 5 de 5
+E ae Documento ficticio, criado para o case pratico da Novo Ambiente. Nomes, cédigos, enderegos e pregos nao correspondem a nenhum fornecedor real :
