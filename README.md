@@ -24,6 +24,14 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
 
+python rodar.py
+```
+
+`rodar.py` executa as duas etapas em sequência e usa o PDF de exemplo por padrão. Para outro arquivo: `python rodar.py caminho\do\arquivo.pdf`.
+
+Se preferir rodar uma etapa de cada vez:
+
+```powershell
 python extrair_pdf.py Case_IA_Tabela_de_Precos_Exemplo.pdf
 python montar_planilha.py
 ```
